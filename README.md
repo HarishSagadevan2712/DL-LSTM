@@ -29,9 +29,9 @@ Evaluate model accuracy, plot loss curves, and visualize predictions on a sample
 
 ## PROGRAM
 
-### Name: S R AMIRITHA
+### Name:Harish S
 
-### Register Number: 212224220009
+### Register Number: 212224110022
 
 ```python
 import pandas as pd
